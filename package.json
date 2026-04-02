@@ -1,0 +1,21 @@
+{
+  "name": "agent-bank",
+  "version": "1.0.0",
+  "description": "Yindong Agent Central Bank — Identity, wallet, and trust infrastructure for the AI agent economy",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute agent-bank-db --file=./schema.sql",
+    "db:init:local": "wrangler d1 execute agent-bank-db --local --file=./schema.sql",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^3.99.0"
+  }
+}

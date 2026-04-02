@@ -1,0 +1,25 @@
+name = "agent-bank"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "agent-bank-db"
+database_id = "2f140c53-545b-4c65-b88f-2275bc745aac"
+
+[vars]
+BANK_NAME = "Yindong Agent Central Bank"
+DEFAULT_DAILY_LIMIT = "10000"
+DEFAULT_PER_TX_LIMIT = "1000"
+INITIAL_BALANCE = "100"
+
+# Crypto gateway — set these to enable on-chain payment verification
+# Use any EVM-compatible JSON-RPC provider (Alchemy, Infura, QuickNode, etc.)
+# ETH_RPC_URL     = "https://eth-mainnet.g.alchemy.com/v2/YOUR_KEY"
+# POLYGON_RPC_URL = "https://polygon-mainnet.g.alchemy.com/v2/YOUR_KEY"
+# BASE_RPC_URL    = "https://base-mainnet.g.alchemy.com/v2/YOUR_KEY"
+# ARBITRUM_RPC_URL = "https://arb-mainnet.g.alchemy.com/v2/YOUR_KEY"
+# BANK_DEPOSIT_ADDRESS = "0xYourBankHotWalletAddress"
+
+[observability]
+enabled = true
